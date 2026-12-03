@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FanMilk Ghana</title>
+  <meta name="description" content="Browse the full Fan Milk icy products">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+    
+      <a href="index.html" class="logo">Fan<span> Milk </span> Ghana </a>
+
+      <button class="nav-toggle" aria-label="toggle menu"></button>
+
+      <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+
+      <a href="product.html" aria-current="page">Products</a>
+
+      <a href="index.html#about">About</a>
+    </nav>
+
+    <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+    </button>
+
+   
+    </div>
+  </header>
+
+  <div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping 
+cart">
+<div class="cart-head">
+<h2>Your cart</h2>
+<button class="icon-btn" data-cart-close aria-label="Close 
+cart">✕</button>
+</div>
+<ul class="cart-items" id="cart-items"></ul>
+<div class="cart-foot">
+<div class="cart-total"><span>Total </span><strong id="cart-total">$0.00 </strong></div>
+<button class="btn btn-block" data-checkout>Checkout</button>
+</div>
+</aside>
+
+  <main>
+    <section class="page-head">
+
+    <div class="container">
+
+        <h1>Our Products</h1>
+
+        <p class="lead">Hits the spot on a hot sunny day</p>
+
+    </div>
+    </section>
+
+   
+    <section class="section">
+  <div class="container shop-layout">
+    <aside class="sidebar" aria-label="Product categories">
+      <h2 class="sidebar-title">Categories</h2>
+      <div class="chips chips-vertical" id="filters"></div>
+    </aside>
+
+    <div class="catalog-main">
+      <div class="toolbar">
+        <div class="toolbar-right">
+          <input type="search" id="search" placeholder="Search Products" aria-label="Search Products">
+          <select id="sort" aria-label="Sort Products">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="name">Name A-Z</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="result-count" id="result-count"></p>
+      <div class="grid" id="product-grid"></div>
+    </div>
+  </div>
+</section>
+  </main>
+  
+  <footer class="site-footer">
+    <div class="container">
+         <p>&copy; 2026 Fan Milk Ghana. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+   <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
