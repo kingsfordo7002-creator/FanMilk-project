@@ -904,3 +904,20 @@ border-bottom: 1px solid var(--border);
       transform: translateY(-2px);
 box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
 }
+
+@media (max-width: 768px) {
+  header .header-inner,
+  .navbar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .search-bar,
+  header input[type="search"],
+  header input[type="text"] {
+    order: 3;
+    flex: 1 1 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+}
