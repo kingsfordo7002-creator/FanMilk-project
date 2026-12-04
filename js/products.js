@@ -12,7 +12,7 @@ const PRODUCTS=[
         name:"FanChoco Ice Cream", category:"Chocolate Ice Cream",
         description:"Rich and creamy chocolate ice cream for chocolate lovers.",
         price:4.50,
-        image:"images/Chocolate Fan ice.jpg"
+        image:"images/Chocolate Fan Ice.jpg"
     },
     {
         id:3,

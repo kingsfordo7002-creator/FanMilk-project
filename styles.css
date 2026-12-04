@@ -215,21 +215,7 @@ h2{
     cursor: pointer;
   }
 
-  .wishlist-btn{
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-    background: var(--accent);
-    color: #fff;
-    border: none;
-    padding: 0.5rem 1rem;
-    border-radius: 999px;   
-    font:inherit;
-    font-weight: bold;
-    cursor: pointer;
-  }
-
-  .cart-btn:hover , .wishlist-btn:hover{
+  .cart-btn:hover{
      background: var(--accent-dark);
     border-color: var(--accent-dark);
   }
@@ -554,7 +540,7 @@ h2{
     font: inherit;
     padding: .6rem  1rem;
     border: 1px solid var(--border);
-    border: raduis 999px;
+     border-radius:  999px;
     background: var(--surface);
   }
 
@@ -818,14 +804,20 @@ transition: transform .3s ease;
   max-width: 320px;
    margin: 0 auto;
    }
+
+   .toolbar{
+    flex-wrap: wrap;
+    gap: 0.5rem;
+   }
    
 .toolbar-right {
    width: 100%;
    }
 
 .toolbar input {
-   flex: 1;
-    min-width: 0; 
+   flex:1 1 100%;
+    min-width: 0;
+    width: 100%; 
   }
 }
 @media (max-width: 640px) {
