@@ -6,16 +6,30 @@
     <title>FanMilk Ghana</title>
     <meta name="description" content="FanIce Ghana is a leading provider of ice cream and frozen treats in Ghana. We offer a wide range of delicious flavors and products to satisfy your sweet cravings.">
     <link rel="stylesheet" href="styles.css">
+
+    <link rel="icon" href="data:," />
 </head>
 <body>
     <header class="site-header">
         <div class="container nav">
             <a href="index.html" class="logo">Fan<span>Milk</span> Ghana</a>
-            <button class="menu-toggle" aria-label="Toggle menu">  </button>
-                <span class="hamburger"></span>
+            <button 
+      type="btn"
+      class="menu-toggle nav-toggle"
+      aria-label="Toggle menu"
+      aria-expanded="false"
+      aria-controls="nav-links"
+    >
+      ☰ </button>
+
+      
+                
+
+                
                 <nav class="nav-links">
                     
-                        <li><a href="index.html">Home</a></li>
+                    
+                        <li><a href="index.html" aria-current="page">Home</a></li>
                         
                         <li><a href="product.html">Products</a></li>
 
@@ -27,12 +41,15 @@
                 <span class="badge" data-cart-count>0</span>
                 </button>
 
-               
+    <div class="header-actions">
+    
+    </button>
         </div>
+
+        
     </header>
     
-        <!-- Cart drawer -->
-<div class="overlay" data-cart-close></div>
+   <div class="overlay" data-cart-close></div>
 <aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping 
 cart">
 <div class="cart-head">
@@ -42,7 +59,7 @@ cart">✕</button>
 </div>
 <ul class="cart-items" id="cart-items"></ul>
 <div class="cart-foot">
-<div class="cart-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+<div class="cart-total"><span>Total </span><strong id="cart-total">$0.00 </strong></div>
 <button class="btn btn-block" data-checkout>Checkout</button>
 </div>
 </aside>
@@ -92,7 +109,7 @@ cart">✕</button>
                             <a href="product.html" class="btn btn-primary">Add to cart</a>
                         </div>
                         <div class="product-card">
-                            <img src="images/chocolate Fan Ice .jpg" alt="Chocolate Ice Cream">
+                            <img src="images/Chocolate Fan Ice.jpg" alt="Chocolate Ice Cream">
                             <h3>Chocolate Ice Cream</h3>
                             <p>Rich and creamy chocolate ice cream for chocolate lovers.</p>
                             <a href="product.html" class="btn btn-primary">Shop Now</a>
@@ -106,7 +123,7 @@ cart">✕</button>
                             <a href="product.html" class="btn btn-primary">Add to cart</a>
                         </div>
                         <div class="product-card">
-                            <img src="images/FanYogo strawberry.jpg" alt="Strawberry Ice Cream">
+                            <img src="images/FanYogo Strawberry.jpg" alt="Strawberry Ice Cream">
                             <h3>Strawberry Ice Cream</h3>
                             <p>Fresh strawberry flavor that will delight your taste buds.</p>
                             <a href="product.html" class="btn btn-primary">Shop Now</a>

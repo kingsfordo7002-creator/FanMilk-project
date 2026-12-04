@@ -12,7 +12,7 @@ const PRODUCTS=[
         name:"FanChoco Ice Cream", category:"Chocolate Ice Cream",
         description:"Rich and creamy chocolate ice cream for chocolate lovers.",
         price:4.50,
-        image:"images/chocolate fan ice .jpg"
+        image:"images/Chocolate Fan ice.jpg"
     },
     {
         id:3,
@@ -26,15 +26,15 @@ const PRODUCTS=[
         name:" FanYogo Strawberry Flavoured Ice Cream", category:"Strawberry Ice Cream",
         description:"Fresh strawberry flavor that will delight your taste buds.",
         price:5.00,
-        image:"images/FanYogo strawberry.jpg"
+        image:"images/FanYogo Strawberry.jpg"
     },
 
      {
         id:5,
-        name:" FanIce Vanilla &strawberry flavoured Ice Cream 2L", category:"Vanilla Ice Cream",
+        name:" FanIce Vanilla & Strawberry flavoured Ice Cream 2L", category:"Vanilla Ice Cream",
         description:"Classic vanilla flavor made with the finest ingredients.",
         price:25.00,
-        image:"images/fanIce vanilla strawberry.png"
+        image:"images/fanIce Vanilla strawberry.png"
     },
 
      {
@@ -82,7 +82,7 @@ const PRODUCTS=[
         name:"FanIce Vanilla flavoured Ice Cream 500ml", category:"Vanilla Ice Cream",
         description:"Classic vanilla flavor made with the finest ingredients.",
         price:12.00,
-        image:"images/fanice American vanilla Icecream 500ml.png"
+        image:"images/fanice American Vanilla Icecream 500ml.png"
     },
 
      {
@@ -185,7 +185,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
      if(filters) {
     filters.addEventListener("click", e => {
-        const chip =e.target.closet("[data-category]");
+        const chip =e.target.closest("[data-category]");
         if (!chip) return;
         activeCategory =chip.dataset.category;
         const url=new URL(location);
@@ -226,6 +226,23 @@ if (filters) {
     }
     history.replaceState(null, "", url);
     render();
-  });
+
+    });
 }
-})
+
+document.addEventListener("click", (e) => {
+    const toggle = e.target.closest(".nav-toggle");
+    if (!toggle) {
+
+    const nav =
+    document.getElementById(".nav-links") ||
+    document.querySelector(".nav-links, nav");
+    document.getElementById("header nav")
+    if (!nav) {
+
+    const isOpen = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(isOpen));
+    }
+}
+});
+});

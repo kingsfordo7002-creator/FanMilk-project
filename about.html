@@ -1,12 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FanMilk Ghana</title>
+  <meta name="description" content="Browse the full Fan Milk icy products">
+  <link rel="stylesheet" href="styles.css">
 
+  <link rel="icon" href="data:," />
+
+</head>
 <body>
+
+  <header class="site-header">
+    <div class="container nav">
     
+      <a href="index.html" class="logo">Fan<span> Milk </span> Ghana </a>
+
+          <button 
+      type="btn"
+      class="menu-toggle nav-toggle"
+      aria-label="Toggle navigation"
+      aria-expanded="false"
+      aria-controls="nav-links"
+    >
+      ☰ </button>
+
+      <button class="nav-toggle" aria-label="toggle menu"></button>
+
+      <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+
+      <a href="product.html">Products</a>
+
+      <a href="index.html#about" aria-current="page">About</a>
+
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+    </button>
+     
+    </div>
+     
+
+   
+    
+  </header>
+
+   <div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping 
+cart">
+<div class="cart-head">
+<h2>Your cart</h2>
+<button class="icon-btn" data-cart-close aria-label="Close 
+cart">✕</button>
+</div>
+<ul class="cart-items" id="cart-items"></ul>
+<div class="cart-foot">
+<div class="cart-total"><span>Total </span><strong id="cart-total">$0.00 </strong></div>
+<button class="btn btn-block" data-checkout>Checkout</button>
+</div>
+</aside>
+ <h2>More Info</h2>
+
+ <p>Fan Milk was founded by a Danish enterpreneur (Erik Emborg), Fan Milk Limited has been in existenc since 1962. The company was converted to a public limited liability in 1969, and is currently engaged in the production and distribution of quality refreshing milk based and fruit-based products.</p>
+
+ <p>Our milk-based products consist of a range of frozenn ice creams, frozen flavoured milk drinks and yoghurt drinks(both frozen and ambient or drinkable). Our brands in this segment are FanYogo, FanChoco, FanIce, FanMaxx, superYogo and Fanvanille.</p>
+
+ <p>Our fruit-based products include fruit drinks and frozen lolly.Brands in this segment are FanDango and FanJoy</p>
+
+ <p>FanMilk has a strong commitment to produce quality, healthy and nutritious products for consumers. We are certified by ISO, Ghana Standards Authority and the Ghana Food And Drugs Authority.</p>
+  
+  <footer class="site-footer">
+    <div class="container">
+         <p>&copy; 2026 Fan Milk Ghana. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+   <script src="js/cart.js"></script>
+
+
+   <script src="js/home.js"></script>
 </body>
 </html>

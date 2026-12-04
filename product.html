@@ -6,6 +6,8 @@
   <title>FanMilk Ghana</title>
   <meta name="description" content="Browse the full Fan Milk icy products">
   <link rel="stylesheet" href="styles.css">
+
+  <link rel="icon" href="data:," />
 </head>
 <body>
 
@@ -13,8 +15,17 @@
     <div class="container nav">
     
       <a href="index.html" class="logo">Fan<span> Milk </span> Ghana </a>
-
+          <button 
+      type="btn"
+      class="menu-toggle nav-toggle"
+      aria-label="Toggle menu"
+      aria-expanded="false"
+      aria-controls="nav-links"
+    >
+      ☰ </button>
       <button class="nav-toggle" aria-label="toggle menu"></button>
+
+      
 
       <nav class="nav-links">
 
@@ -23,14 +34,22 @@
       <a href="product.html" aria-current="page">Products</a>
 
       <a href="index.html#about">About</a>
+
+      <a href="contact.html">Contact</a>
+
     </nav>
+
+    
+
+   
 
     <button class="cart-btn" data-cart-open aria-label="Open cart">
         Cart <span class="badge" data-cart-count>0</span>
     </button>
 
+    
    
-    </div>
+   
   </header>
 
   <div class="overlay" data-cart-close></div>

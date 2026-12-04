@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FanMilk Ghana</title>
+  <meta name="description" content="Browse the full Fan Milk icy products">
+  <link rel="stylesheet" href="styles.css">
+
+  <link rel="icon" href="data:," />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+    
+      <a href="index.html" class="logo">Fan<span> Milk </span> Ghana </a>
+
+          <button 
+      type="btn"
+      class="menu-toggle nav-toggle"
+      aria-label="Toggle menu"
+      aria-expanded="false"
+      aria-controls="nav-links"
+    >
+      ☰ </button>
+
+      <button class="nav-toggle" aria-label="toggle menu"></button>
+
+      <nav class="nav-links">
+
+        <a href="index.html">Home</a>
+
+      <a href="product.html">Products</a>
+
+      <a href="index.html#about" >About</a>
+
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+
+    <button class="cart-btn" data-cart-open aria-label="Open cart">
+        Cart <span class="badge" data-cart-count>0</span>
+    </button>
+
+   
+    </div>
+    
+  </header>
+
+   <div class="overlay" data-cart-close></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping 
+cart">
+<div class="cart-head">
+<h2>Your cart</h2>
+<button class="icon-btn" data-cart-close aria-label="Close 
+cart">✕</button>
+</div>
+<ul class="cart-items" id="cart-items"></ul>
+<div class="cart-foot">
+<div class="cart-total"><span>Total </span><strong id="cart-total">$0.00 </strong></div>
+<button class="btn btn-block" data-checkout>Checkout</button>
+</div>
+</aside>
+
+    <section id="info">
+        <h3> Contact Info</h3>
+    
+     
+                            <h4>Email</h4>
+                            <a href="mailto:kings@example.com" class="email-btn">Tap to send email</a>
+                        
+                    
+                    
+                   
+                            <h4>Phone</h4>
+                            <a href="tel:+233558739510" class="call-btn">Tap to call</a> 
+                     
+
+                            <h4>Location</h4>
+                            <span>Dadeban Road,North Industrial Area, Accra</span>
+                       
+    </section>
+
+
+  
+  <footer class="site-footer">
+    <div class="container">
+         <p>&copy; 2026 Fan Milk Ghana. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+   <script src="js/cart.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

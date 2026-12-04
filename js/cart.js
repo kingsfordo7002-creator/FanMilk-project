@@ -81,10 +81,18 @@ function toast(message) {
 document.addEventListener("click", e=> {
     const add=e.target.closest("[data-add]");
     if (add) {
-        const p =PRODUCTS.find(p=> p.id === Number(add.dataset.add));
+        const list=
+        typeof PRODUCTS !== "undefined"
+        ?PRODUCTS
+        : typeof Products !== "undefined"
+        ?Products
+        :[];
+        const p =list.find((item) => item.id === Number(add.dataset.add));
         if(!p) return;
         Cart.add(p.id);
+        if(typeof toast ==="function"){ 
         toast(`${p.name} added to cart`);
+        }
         return;
     }
 
@@ -104,11 +112,20 @@ document.addEventListener("click", e=> {
         localStorage.removeItem(CART_KEY);
         renderCart();
         openCart(false);
-        toast("Thank you for your purchase! Your order has been recieved.");
+        toast("Thank you for your purchase! Your order has been received.");
     }
+       const toggle = e.target.closest(".nav-toggle, .menu-toggle");
+if (toggle) {
+  const nav =
+    document.getElementById("nav-links") ||
+    document.querySelector(".nav-links") ||
+    document.querySelector(".nav") ||
+    document.querySelector("header nav");
+  if (nav) {
+    const isOpen = nav.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(isOpen));
+  }
 
-    if (e.target.closest(".nav-toggle")) {
-        document.querySelector(".nav-links")?.classList.toggle("open");
     }
 });
 
@@ -117,8 +134,12 @@ document.addEventListener("keydown", e => {
 });
 
 function openCart(open){
-    document.body.classList.toggle("cart-open", open);
     const cartEl=document.getElementById("cart");
+    if (!open && cartEl && cartEl.contains(document.activeElement)) {
+        document.activeElement.blur();
+    }
+    document.body.classList.toggle("cart-open", open);
+
     if (cartEl){
     cartEl.setAttribute("aria-hidden", String(!open));
     }
@@ -132,4 +153,6 @@ window.addEventListener("storage", e => {
         renderCart();
         const year=document.getElementById("year");
         if (year)year.textContent =new Date().getFullYear();
+
+        
 });
