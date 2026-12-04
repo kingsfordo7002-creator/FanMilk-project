@@ -105,7 +105,7 @@ function formatPrice(n){
 function productMedia(p){ if (p.image) {
     return `<img src="${p.image}" alt="${p.name}">`;
   }
-  return `<img src="images/default-product-image.jpg" alt="${product.name}" loading ="lazy">`;
+  return `<img src="images/default-product-image.jpg" alt="${p.name}" loading ="lazy">`;
 }
 
 
@@ -124,7 +124,7 @@ function productCard(p){
 
             <span class="card-price">${formatPrice(p.price)}</span>
 
-            <button class="btn btn-primary" data-add="${p.id}">Add to Cart</button>
+            <button class="btn btn-primary add-to-cart-btn" data-add="${p.id}">Add to Cart</button>
             </div>
         </div>
     </article>
@@ -143,7 +143,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if(filters) {
     filters.innerHTML =["ALL", ...CATEGORIES].map(Category => 
-        `<button class="chip" data-category="${Category}</button>`
+        `<button class="chip" data-category="${Category}>${Category}</button>`
     ).join("");
 }
 
@@ -156,7 +156,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const sorters={
             featured: (a,b) => b.featured
- - a.featured || a. id - b.id,
+ - (a.featured || 0) || a.id - b.id,
  "price-asc": (a, b) => a.price -b.price,
  "price-desc": (a, b) =>b.price -a.price,
  name: (a, b) => a.name.localeCompare(b.name),
@@ -173,7 +173,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
         if(resultCount){
-        resultCount.textContent= `${list.length === 1 ? "item" : "items"}`;
+        resultCount.textContent= `${list.length} ${list.length === 1 ? "item" : "items"}`;
         }
          
         if(grid) {
@@ -232,7 +232,7 @@ if (filters) {
 
 document.addEventListener("click", (e) => {
     const toggle = e.target.closest(".nav-toggle");
-    if (!toggle) {
+    if (toggle) {
 
     const nav =
     document.getElementById(".nav-links") ||
@@ -243,6 +243,8 @@ document.addEventListener("click", (e) => {
     const isOpen = nav.classList.toggle("open");
     toggle.setAttribute("aria-expanded", String(isOpen));
     }
+    return;
 }
+
 });
 });
